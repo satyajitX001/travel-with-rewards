@@ -1,0 +1,14 @@
+{
+  "expo": {
+    "name": "Travel Rewards",
+    "slug": "travel-rewards-app",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "plugins": [
+      "expo-asset"
+    ]
+  }
+}
